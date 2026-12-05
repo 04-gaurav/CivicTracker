@@ -1,0 +1,12 @@
+{
+  "name": "civictracker-root",
+  "version": "1.0.0",
+  "description": "CivicTracker - Smart Civic Issue Reporting and Tracking Platform",
+  "private": true,
+  "scripts": {
+    "dev": "start-dev.bat",
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev"
+  }
+}
